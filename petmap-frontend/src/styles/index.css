@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Leaflet default styles - ensure map tiles & controls render properly */
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+}
